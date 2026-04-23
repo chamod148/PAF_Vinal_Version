@@ -19,4 +19,4 @@ public interface MaintenanceTicketRepository extends MongoRepository<Maintenance
     Optional<MaintenanceTicket> findByAnyImageId(String imageId);
 }
 
-// pass 7
+// pass 8
