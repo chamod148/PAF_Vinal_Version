@@ -6,3 +6,5 @@ public record BookingTimeUpdateRequest(Instant startTime, Instant endTime) {
 }
 
 // pass 10
+
+// pass 9
