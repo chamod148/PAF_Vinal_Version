@@ -260,3 +260,5 @@ public class MaintenanceService {
         return TicketResponse.from(t, reporterEmail, assignedTechnicianEmail, images, comments);
     }
 }
+
+// pass 6
